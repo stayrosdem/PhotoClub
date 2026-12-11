@@ -1,0 +1,27 @@
+
+[
+  {
+    "label": "Αρχική",
+    "page": "home"
+  },
+  {
+    "label": "Σχετικά",
+    "page": "about"
+  },
+  {
+    "label": "Σύνδεση",
+    "page": "login"
+  },
+  {
+    "label": "Εγγραφή",
+    "page": "register"
+  },
+  {
+    "label": "Προφίλ",
+    "page": "profile"
+  },
+  {
+    "label": "Αποσύνδεση",
+    "page": "logout"
+  }
+]

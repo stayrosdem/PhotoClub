@@ -1,0 +1,35 @@
+
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #f4f1eb;
+}
+
+.label {
+    -fx-text-fill: #20242c;
+}
+
+.button {
+    -fx-background-color: #d6a85f;
+    -fx-text-fill: #20242c;
+    -fx-font-weight: bold;
+    -fx-padding: 9px 18px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #edc47d;
+}
+
+.text-field,
+.password-field {
+    -fx-padding: 10px;
+    -fx-background-radius: 5px;
+    -fx-border-color: #d6a85f;
+    -fx-border-radius: 5px;
+}
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #d6a85f;
+}
